@@ -10,12 +10,6 @@ Make sure these are installed on your machine
 
 * pyenv
 
-  * For macOS
-
-    * `brew install openssl readline sqlite3 xz zlib`
-
-    * `brew install pyenv`
-
 * pip
 
 * pipenv
